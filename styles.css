@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: 200px; /* мінімальна висота */
+  margin-bottom: 20px;
+  background-color: #f0f0f0; /* фон поки зображення не завантажене */
+  transition: opacity 1s ease-in-out; /* анімація появи */
+  opacity: 0;
+}
+
+img.loaded {
+  opacity: 1; /* робимо видимим, коли завантажилось */
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
